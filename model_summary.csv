@@ -1,0 +1,11 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Site type: Clinic vs Community center,1.098,0.574,2.102,0.7766
+Site type: Library vs Community center,3.412,1.882,6.189,0.0001
+Site type: Campus vs Community center,1.935,0.896,4.178,0.0929
+Site type: Partner organization vs Community center,1.475,0.735,2.963,0.2743
+Region: Central vs North,1.257,0.72,2.194,0.4204
+Region: South vs North,1.183,0.695,2.015,0.5353
+Restock schedule: Every 2 weeks vs Weekly,1.129,0.57,2.236,0.7286
+Restock schedule: Monthly vs Weekly,2.172,1.14,4.137,0.0183
+Units distributed last month (per +1 SD = 23.6 units),2.025,1.616,2.538,0.0
+Days since last restock (per +1 SD = 9.1 days),1.584,1.275,1.969,0.0

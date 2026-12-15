@@ -1,0 +1,521 @@
+record_id,period,site_type,region,restock,prior_units,days_since_restock,stockout
+1,Dec 2025,Community center,Central,Every 2 weeks,51,12,0
+2,Apr 2025,Partner organization,South,Every 2 weeks,23,15,0
+3,Jun 2026,Community center,North,Monthly,79,14,0
+4,May 2025,Clinic,Central,Every 2 weeks,36,21,0
+5,Jun 2026,Library,Central,Every 2 weeks,25,19,0
+6,Jan 2026,Campus,North,Monthly,23,17,0
+7,Sep 2025,Partner organization,South,Monthly,31,25,0
+8,Apr 2026,Partner organization,South,Weekly,43,5,0
+9,Sep 2026,Partner organization,Central,Every 2 weeks,39,39,0
+10,Jul 2026,Library,South,Monthly,0,2,0
+11,Jun 2026,Campus,North,Every 2 weeks,39,22,0
+12,Mar 2025,Community center,North,Monthly,35,14,0
+13,Apr 2025,Campus,Central,Every 2 weeks,42,11,0
+14,Aug 2026,Library,North,Every 2 weeks,45,24,1
+15,Dec 2025,Community center,South,Monthly,3,10,0
+16,Dec 2026,Clinic,South,Monthly,55,33,0
+17,Apr 2025,Campus,North,Every 2 weeks,10,22,0
+18,Jun 2025,Community center,South,Weekly,33,14,0
+19,Dec 2025,Library,North,Monthly,30,16,0
+20,May 2025,Library,South,Monthly,38,10,1
+21,Nov 2025,Campus,North,Every 2 weeks,51,35,1
+22,Sep 2025,Partner organization,South,Weekly,68,32,1
+23,Mar 2025,Community center,South,Monthly,57,19,0
+24,Jun 2026,Clinic,North,Monthly,0,11,0
+25,Jul 2026,Partner organization,Central,Monthly,43,20,0
+26,Feb 2025,Library,South,Monthly,30,32,0
+27,Oct 2026,Community center,North,Every 2 weeks,80,27,1
+28,Oct 2025,Partner organization,South,Every 2 weeks,59,11,0
+29,Jun 2026,Clinic,Central,Every 2 weeks,62,16,0
+30,Oct 2025,Community center,Central,Monthly,17,20,0
+31,Apr 2026,Clinic,North,Weekly,24,16,0
+32,Nov 2026,Library,North,Monthly,15,18,1
+33,Oct 2025,Clinic,South,Monthly,68,26,0
+34,Aug 2025,Clinic,North,Monthly,60,38,0
+35,Feb 2026,Clinic,South,Monthly,55,10,0
+36,Mar 2026,Clinic,South,Every 2 weeks,50,20,1
+37,Mar 2025,Clinic,Central,Monthly,66,14,1
+38,Jun 2026,Campus,Central,Monthly,74,25,1
+39,Dec 2025,Community center,South,Every 2 weeks,48,18,0
+40,Feb 2025,Campus,South,Weekly,33,0,0
+41,Nov 2025,Community center,South,Every 2 weeks,43,26,0
+42,Sep 2026,Campus,South,Monthly,32,4,1
+43,Feb 2025,Community center,Central,Every 2 weeks,62,16,0
+44,Jan 2026,Clinic,Central,Monthly,13,25,1
+45,May 2025,Clinic,North,Monthly,39,22,1
+46,Sep 2026,Clinic,North,Monthly,92,10,0
+47,Sep 2025,Library,South,Every 2 weeks,57,23,1
+48,Nov 2025,Partner organization,South,Monthly,15,25,0
+49,Jan 2026,Library,South,Every 2 weeks,12,11,0
+50,Nov 2026,Community center,South,Every 2 weeks,56,15,0
+51,Jun 2026,Community center,South,Monthly,36,16,0
+52,Nov 2026,Campus,South,Weekly,83,29,1
+53,Jul 2025,Library,North,Every 2 weeks,14,23,1
+54,Jul 2025,Community center,North,Every 2 weeks,38,14,0
+55,Sep 2025,Campus,South,Every 2 weeks,35,30,0
+56,Mar 2025,Campus,North,Monthly,38,7,1
+57,Feb 2026,Library,Central,Monthly,42,20,1
+58,Jun 2025,Community center,Central,Monthly,28,24,0
+59,Apr 2026,Library,South,Every 2 weeks,35,19,1
+60,Nov 2025,Library,North,Monthly,79,24,1
+61,Feb 2026,Library,South,Monthly,37,2,0
+62,Oct 2026,Library,South,Every 2 weeks,63,17,0
+63,Dec 2025,Community center,North,Monthly,67,26,0
+64,May 2025,Partner organization,North,Monthly,48,29,1
+65,Apr 2025,Community center,Central,Every 2 weeks,45,27,0
+66,Jul 2026,Clinic,Central,Every 2 weeks,53,35,1
+67,Jan 2026,Library,North,Monthly,63,8,1
+68,May 2025,Library,South,Monthly,10,20,0
+69,Dec 2026,Clinic,South,Monthly,18,19,1
+70,Feb 2025,Clinic,South,Monthly,47,11,1
+71,Jun 2025,Clinic,South,Every 2 weeks,0,6,0
+72,May 2025,Clinic,Central,Every 2 weeks,55,11,1
+73,Apr 2025,Community center,North,Monthly,64,25,1
+74,Mar 2025,Library,South,Monthly,34,20,1
+75,Apr 2026,Partner organization,North,Monthly,9,23,0
+76,Oct 2025,Clinic,Central,Every 2 weeks,29,27,0
+77,Mar 2026,Library,South,Weekly,21,19,1
+78,Dec 2025,Clinic,South,Weekly,60,18,0
+79,Oct 2026,Library,Central,Weekly,52,16,0
+80,Jul 2026,Community center,Central,Weekly,23,12,0
+81,Jun 2026,Campus,Central,Monthly,18,14,0
+82,May 2025,Library,Central,Monthly,56,29,1
+83,Dec 2025,Community center,North,Every 2 weeks,31,20,0
+84,Aug 2026,Community center,South,Weekly,26,11,0
+85,Aug 2025,Community center,Central,Every 2 weeks,116,18,1
+86,Sep 2025,Clinic,North,Monthly,11,14,0
+87,Jan 2025,Partner organization,Central,Monthly,69,7,0
+88,Sep 2026,Campus,South,Monthly,58,26,0
+89,Dec 2025,Partner organization,North,Every 2 weeks,56,18,0
+90,Mar 2025,Community center,Central,Every 2 weeks,65,10,0
+91,Apr 2026,Clinic,Central,Every 2 weeks,4,15,0
+92,Feb 2026,Clinic,South,Monthly,46,22,1
+93,Mar 2026,Clinic,South,Monthly,24,5,0
+94,Feb 2026,Partner organization,Central,Monthly,39,12,1
+95,Apr 2025,Clinic,South,Monthly,77,20,0
+96,Jun 2025,Clinic,South,Every 2 weeks,43,17,0
+97,May 2025,Library,North,Monthly,28,20,0
+98,Jun 2025,Campus,South,Every 2 weeks,33,18,0
+99,Jul 2026,Library,South,Every 2 weeks,26,27,1
+100,Jul 2026,Community center,Central,Monthly,73,33,1
+101,Sep 2025,Clinic,North,Every 2 weeks,57,16,0
+102,Sep 2026,Community center,South,Monthly,45,19,1
+103,Nov 2025,Library,South,Monthly,50,28,1
+104,Oct 2025,Partner organization,North,Weekly,4,22,0
+105,Jan 2026,Community center,Central,Monthly,46,13,0
+106,Aug 2026,Clinic,South,Weekly,40,23,0
+107,Jul 2025,Community center,North,Monthly,0,12,0
+108,Nov 2025,Community center,North,Monthly,36,31,0
+109,Apr 2025,Clinic,North,Every 2 weeks,18,23,0
+110,Feb 2025,Community center,Central,Weekly,17,31,0
+111,Jun 2025,Partner organization,Central,Every 2 weeks,77,15,1
+112,Jun 2025,Community center,South,Monthly,45,19,0
+113,May 2026,Community center,North,Weekly,32,30,1
+114,May 2026,Campus,South,Weekly,21,23,0
+115,Nov 2026,Partner organization,North,Every 2 weeks,15,18,0
+116,Jul 2026,Campus,South,Monthly,59,26,1
+117,Feb 2025,Library,Central,Monthly,68,17,0
+118,Aug 2026,Clinic,Central,Monthly,61,8,0
+119,Dec 2025,Campus,South,Monthly,22,6,0
+120,Jun 2025,Community center,Central,Weekly,29,22,0
+121,May 2026,Community center,Central,Every 2 weeks,34,8,0
+122,Feb 2026,Library,Central,Monthly,19,32,1
+123,Aug 2025,Library,Central,Monthly,53,22,1
+124,Mar 2025,Campus,South,Every 2 weeks,54,18,0
+125,Dec 2026,Community center,North,Weekly,37,21,1
+126,Sep 2025,Community center,North,Monthly,55,28,0
+127,Nov 2026,Clinic,South,Weekly,48,19,0
+128,Jan 2025,Clinic,Central,Every 2 weeks,35,15,0
+129,Jan 2026,Community center,North,Monthly,37,13,0
+130,Sep 2025,Library,North,Monthly,37,36,1
+131,Jan 2026,Library,North,Monthly,76,7,1
+132,Jun 2026,Clinic,Central,Monthly,24,15,0
+133,Jul 2025,Clinic,South,Monthly,19,9,0
+134,May 2026,Clinic,Central,Every 2 weeks,0,7,0
+135,Dec 2025,Community center,South,Monthly,70,6,0
+136,May 2025,Community center,South,Monthly,73,22,1
+137,Mar 2026,Partner organization,North,Monthly,29,15,0
+138,Jul 2026,Community center,South,Monthly,0,15,0
+139,Mar 2025,Community center,Central,Every 2 weeks,47,19,0
+140,Feb 2026,Campus,North,Every 2 weeks,40,24,1
+141,Feb 2025,Community center,Central,Every 2 weeks,15,3,0
+142,Mar 2025,Library,Central,Monthly,50,31,1
+143,Jul 2026,Community center,South,Every 2 weeks,21,30,0
+144,Apr 2026,Community center,Central,Weekly,72,19,0
+145,Jun 2026,Community center,South,Monthly,53,19,0
+146,Jan 2025,Clinic,Central,Monthly,57,18,0
+147,Jun 2025,Community center,North,Monthly,43,5,0
+148,Jan 2025,Community center,South,Monthly,36,25,0
+149,Apr 2025,Clinic,North,Monthly,47,13,0
+150,May 2026,Library,North,Weekly,19,25,1
+151,Nov 2025,Clinic,North,Monthly,15,31,0
+152,Feb 2026,Clinic,South,Every 2 weeks,0,22,0
+153,Jul 2025,Clinic,South,Every 2 weeks,92,0,0
+154,Aug 2026,Partner organization,South,Monthly,93,24,1
+155,Aug 2026,Community center,South,Weekly,47,10,0
+156,Mar 2026,Community center,South,Monthly,36,21,1
+157,Dec 2026,Community center,South,Every 2 weeks,78,17,0
+158,Apr 2026,Community center,South,Every 2 weeks,29,18,0
+159,Jul 2025,Community center,North,Monthly,88,12,0
+160,Apr 2026,Library,Central,Every 2 weeks,30,27,0
+161,May 2025,Clinic,South,Monthly,0,11,1
+162,Jun 2025,Library,South,Every 2 weeks,70,30,1
+163,Jan 2026,Community center,Central,Monthly,0,19,1
+164,Dec 2025,Clinic,North,Monthly,52,15,1
+165,Nov 2025,Clinic,North,Monthly,70,16,1
+166,Dec 2025,Library,Central,Every 2 weeks,42,23,0
+167,Aug 2025,Partner organization,South,Every 2 weeks,22,3,0
+168,Mar 2025,Clinic,South,Monthly,37,18,0
+169,Feb 2025,Clinic,South,Weekly,27,24,0
+170,Jul 2025,Library,Central,Monthly,60,15,0
+171,Oct 2025,Clinic,South,Every 2 weeks,44,13,0
+172,Jun 2025,Clinic,South,Weekly,6,39,0
+173,Dec 2026,Partner organization,South,Weekly,55,7,1
+174,Apr 2026,Partner organization,South,Monthly,40,15,0
+175,Sep 2026,Community center,Central,Monthly,29,5,0
+176,Jan 2025,Library,South,Weekly,93,31,1
+177,May 2026,Partner organization,South,Weekly,28,14,0
+178,Dec 2025,Community center,South,Monthly,20,20,0
+179,Nov 2026,Library,South,Monthly,26,18,0
+180,Oct 2025,Clinic,North,Monthly,40,22,0
+181,Jun 2025,Community center,South,Every 2 weeks,2,19,0
+182,Dec 2025,Library,Central,Monthly,59,21,1
+183,Jul 2026,Community center,North,Monthly,33,32,0
+184,Apr 2025,Clinic,Central,Monthly,41,27,0
+185,Aug 2026,Library,South,Monthly,2,29,0
+186,Mar 2025,Library,South,Weekly,3,15,0
+187,Feb 2025,Library,South,Every 2 weeks,27,18,0
+188,Oct 2025,Campus,Central,Monthly,87,27,1
+189,Sep 2026,Community center,North,Every 2 weeks,27,0,0
+190,Dec 2025,Community center,North,Monthly,62,17,0
+191,Jun 2026,Library,South,Monthly,55,0,0
+192,Jan 2025,Community center,South,Every 2 weeks,87,23,1
+193,Apr 2025,Community center,South,Every 2 weeks,36,0,0
+194,Sep 2025,Clinic,North,Weekly,37,19,0
+195,Jan 2026,Library,South,Weekly,0,13,0
+196,Feb 2025,Community center,Central,Monthly,15,19,0
+197,Nov 2025,Community center,South,Weekly,13,14,0
+198,Jun 2026,Community center,Central,Every 2 weeks,0,34,0
+199,Apr 2025,Clinic,Central,Every 2 weeks,10,14,0
+200,Apr 2025,Community center,South,Every 2 weeks,67,20,1
+201,Oct 2026,Community center,South,Monthly,42,11,1
+202,Sep 2026,Library,North,Monthly,50,26,0
+203,Feb 2025,Community center,North,Every 2 weeks,57,18,0
+204,Feb 2025,Community center,South,Monthly,55,20,1
+205,Dec 2025,Library,Central,Monthly,0,27,0
+206,Jul 2026,Partner organization,South,Monthly,38,37,0
+207,Apr 2026,Clinic,South,Every 2 weeks,66,12,0
+208,Aug 2026,Community center,North,Weekly,114,0,0
+209,Dec 2025,Community center,North,Monthly,39,13,0
+210,Feb 2025,Partner organization,North,Every 2 weeks,65,8,0
+211,Jul 2025,Library,North,Every 2 weeks,47,18,1
+212,Aug 2026,Library,South,Every 2 weeks,27,18,0
+213,Dec 2026,Library,Central,Weekly,4,18,0
+214,Aug 2026,Partner organization,South,Monthly,0,35,1
+215,Nov 2025,Community center,South,Every 2 weeks,21,31,0
+216,Mar 2026,Community center,North,Monthly,73,8,0
+217,Oct 2026,Library,North,Monthly,5,19,0
+218,Aug 2026,Campus,Central,Weekly,19,18,0
+219,Sep 2025,Partner organization,Central,Every 2 weeks,28,8,0
+220,Sep 2025,Partner organization,Central,Monthly,32,42,0
+221,Jun 2026,Library,North,Every 2 weeks,55,23,1
+222,Apr 2026,Clinic,South,Every 2 weeks,39,26,0
+223,Jul 2025,Partner organization,Central,Monthly,35,16,1
+224,Feb 2026,Community center,South,Weekly,33,10,0
+225,Apr 2025,Community center,North,Monthly,31,20,0
+226,Jun 2026,Community center,North,Every 2 weeks,34,19,0
+227,Jun 2025,Library,Central,Every 2 weeks,61,14,1
+228,Jun 2026,Library,North,Every 2 weeks,62,16,1
+229,May 2025,Library,Central,Monthly,4,18,0
+230,Feb 2026,Library,North,Monthly,46,10,0
+231,Oct 2026,Library,Central,Weekly,28,24,0
+232,Oct 2026,Community center,Central,Monthly,0,15,0
+233,Feb 2025,Library,Central,Monthly,64,11,1
+234,Oct 2026,Clinic,South,Monthly,50,29,1
+235,Jul 2025,Library,South,Every 2 weeks,26,20,0
+236,Jun 2026,Partner organization,South,Monthly,21,4,0
+237,Nov 2025,Campus,North,Every 2 weeks,43,12,0
+238,Dec 2025,Community center,South,Monthly,13,2,0
+239,Sep 2026,Campus,Central,Weekly,64,25,0
+240,Dec 2026,Community center,South,Every 2 weeks,27,37,1
+241,Dec 2026,Clinic,South,Every 2 weeks,46,20,1
+242,Jan 2026,Library,South,Weekly,44,8,0
+243,Jan 2026,Library,North,Every 2 weeks,57,23,1
+244,Sep 2026,Community center,South,Every 2 weeks,78,22,0
+245,Jan 2026,Community center,North,Weekly,32,12,1
+246,Jun 2026,Community center,South,Weekly,48,5,0
+247,Dec 2026,Clinic,North,Weekly,15,19,0
+248,Mar 2025,Community center,Central,Monthly,88,36,0
+249,Jul 2025,Community center,North,Monthly,38,16,0
+250,Oct 2026,Clinic,North,Monthly,7,9,0
+251,Feb 2026,Library,Central,Every 2 weeks,41,29,0
+252,Jun 2026,Library,Central,Monthly,54,8,1
+253,Jul 2025,Clinic,North,Monthly,37,21,0
+254,Feb 2025,Clinic,North,Monthly,13,22,0
+255,Aug 2025,Clinic,Central,Every 2 weeks,35,15,0
+256,Nov 2025,Clinic,South,Every 2 weeks,38,6,0
+257,Apr 2025,Campus,South,Every 2 weeks,56,38,0
+258,Dec 2025,Community center,South,Every 2 weeks,70,12,0
+259,Oct 2025,Community center,North,Every 2 weeks,24,0,0
+260,Jun 2026,Community center,South,Every 2 weeks,17,28,0
+261,Sep 2026,Library,Central,Monthly,35,35,1
+262,Apr 2025,Clinic,South,Every 2 weeks,42,4,0
+263,Jul 2025,Clinic,South,Monthly,25,21,0
+264,Oct 2026,Library,South,Monthly,14,6,0
+265,Aug 2025,Community center,South,Weekly,42,11,0
+266,May 2025,Clinic,South,Every 2 weeks,64,9,0
+267,Jun 2025,Partner organization,North,Monthly,64,2,0
+268,Feb 2026,Library,South,Weekly,39,16,0
+269,May 2026,Partner organization,North,Weekly,48,12,0
+270,Aug 2025,Campus,Central,Weekly,0,39,0
+271,Jul 2026,Partner organization,South,Weekly,26,21,0
+272,Jul 2025,Library,North,Every 2 weeks,24,25,0
+273,Jul 2025,Clinic,North,Monthly,51,18,0
+274,Dec 2026,Library,South,Every 2 weeks,23,32,0
+275,Aug 2025,Campus,North,Monthly,62,25,0
+276,Jan 2026,Campus,South,Every 2 weeks,31,14,0
+277,Jan 2025,Partner organization,Central,Monthly,53,15,0
+278,Sep 2026,Community center,Central,Weekly,10,0,0
+279,Apr 2025,Library,Central,Monthly,29,6,0
+280,Oct 2025,Library,North,Monthly,49,17,0
+281,Apr 2025,Library,Central,Every 2 weeks,30,33,0
+282,Sep 2025,Campus,North,Every 2 weeks,81,25,0
+283,Jun 2025,Library,South,Weekly,52,11,0
+284,Apr 2026,Campus,South,Weekly,75,19,1
+285,Mar 2026,Clinic,Central,Every 2 weeks,14,15,0
+286,Mar 2025,Partner organization,South,Weekly,36,13,0
+287,Jul 2025,Partner organization,North,Every 2 weeks,47,18,0
+288,Jan 2026,Partner organization,South,Monthly,78,29,1
+289,Jan 2026,Partner organization,North,Monthly,34,14,0
+290,Sep 2025,Clinic,Central,Every 2 weeks,21,3,0
+291,Dec 2025,Partner organization,South,Weekly,70,32,1
+292,Feb 2025,Community center,North,Monthly,68,0,0
+293,Feb 2025,Library,South,Monthly,36,34,1
+294,Apr 2026,Library,South,Every 2 weeks,60,28,0
+295,May 2026,Partner organization,Central,Weekly,15,16,0
+296,Aug 2025,Community center,Central,Monthly,27,22,0
+297,Dec 2025,Community center,South,Monthly,77,1,1
+298,Apr 2026,Community center,South,Every 2 weeks,53,14,0
+299,Oct 2026,Library,South,Monthly,74,24,1
+300,Mar 2026,Community center,Central,Weekly,95,25,0
+301,Feb 2026,Library,Central,Monthly,49,32,1
+302,Jun 2025,Partner organization,North,Monthly,45,20,0
+303,Jun 2025,Library,South,Monthly,50,23,0
+304,Sep 2025,Community center,Central,Monthly,32,26,0
+305,Jul 2026,Clinic,Central,Monthly,44,26,0
+306,Dec 2026,Campus,Central,Monthly,36,22,0
+307,Nov 2025,Community center,South,Monthly,0,26,0
+308,Nov 2026,Clinic,Central,Monthly,74,32,0
+309,May 2025,Clinic,Central,Every 2 weeks,19,9,0
+310,Dec 2026,Partner organization,North,Every 2 weeks,59,15,0
+311,Apr 2025,Clinic,South,Weekly,19,8,0
+312,Jun 2025,Clinic,South,Monthly,11,27,1
+313,Jul 2026,Library,North,Monthly,38,1,1
+314,Apr 2026,Library,South,Every 2 weeks,53,21,0
+315,Jan 2025,Clinic,Central,Monthly,73,25,0
+316,Sep 2025,Clinic,North,Monthly,14,19,0
+317,Jul 2026,Clinic,Central,Weekly,81,22,0
+318,Jul 2026,Community center,South,Every 2 weeks,56,6,0
+319,May 2026,Partner organization,Central,Every 2 weeks,26,24,1
+320,Mar 2026,Library,South,Weekly,36,30,0
+321,May 2026,Clinic,Central,Every 2 weeks,0,24,0
+322,Mar 2025,Community center,Central,Monthly,34,29,0
+323,May 2026,Partner organization,South,Monthly,64,13,0
+324,Sep 2026,Library,Central,Every 2 weeks,16,20,0
+325,May 2026,Partner organization,South,Every 2 weeks,45,28,0
+326,Aug 2026,Partner organization,South,Weekly,49,18,0
+327,Jun 2026,Community center,Central,Weekly,45,11,0
+328,Jul 2026,Partner organization,Central,Every 2 weeks,61,15,1
+329,Aug 2025,Library,North,Every 2 weeks,31,10,0
+330,Apr 2025,Campus,North,Weekly,20,23,0
+331,Jan 2026,Clinic,North,Every 2 weeks,61,24,0
+332,Aug 2026,Clinic,North,Weekly,22,16,0
+333,Feb 2025,Community center,South,Every 2 weeks,100,0,0
+334,Mar 2026,Partner organization,South,Every 2 weeks,66,19,0
+335,Oct 2026,Campus,Central,Monthly,51,3,1
+336,Mar 2025,Library,Central,Every 2 weeks,36,14,0
+337,Aug 2025,Community center,North,Weekly,91,5,0
+338,Jan 2026,Community center,North,Every 2 weeks,19,22,0
+339,Dec 2025,Partner organization,South,Monthly,73,28,0
+340,Jun 2025,Clinic,Central,Monthly,34,26,0
+341,Oct 2026,Clinic,Central,Every 2 weeks,49,4,0
+342,May 2025,Community center,Central,Every 2 weeks,61,34,1
+343,Aug 2025,Community center,South,Monthly,21,12,0
+344,Jan 2025,Clinic,South,Monthly,80,15,1
+345,Jan 2025,Clinic,Central,Monthly,44,17,0
+346,Feb 2025,Campus,South,Monthly,3,15,0
+347,Jan 2026,Community center,Central,Every 2 weeks,50,25,0
+348,Dec 2025,Campus,Central,Every 2 weeks,58,19,1
+349,Oct 2026,Clinic,Central,Every 2 weeks,0,17,0
+350,Jun 2025,Library,South,Weekly,49,25,0
+351,Dec 2026,Clinic,North,Every 2 weeks,29,0,0
+352,Jul 2025,Library,Central,Every 2 weeks,8,21,0
+353,Jun 2026,Library,South,Every 2 weeks,31,21,0
+354,Mar 2025,Campus,North,Monthly,0,26,1
+355,Jul 2026,Clinic,South,Every 2 weeks,83,11,1
+356,Mar 2025,Campus,Central,Every 2 weeks,50,18,0
+357,Jun 2025,Community center,Central,Monthly,62,3,1
+358,Jan 2025,Clinic,North,Every 2 weeks,53,35,0
+359,Jun 2026,Partner organization,Central,Monthly,26,5,0
+360,Mar 2025,Community center,Central,Monthly,85,28,1
+361,May 2025,Library,Central,Weekly,44,30,0
+362,Apr 2026,Library,Central,Every 2 weeks,16,17,0
+363,Mar 2026,Community center,South,Monthly,48,12,1
+364,Dec 2026,Campus,South,Monthly,22,17,0
+365,Aug 2025,Library,South,Monthly,43,22,1
+366,Mar 2025,Partner organization,Central,Monthly,26,20,1
+367,Jul 2026,Partner organization,South,Monthly,64,8,0
+368,May 2026,Library,North,Monthly,57,22,0
+369,Nov 2026,Community center,North,Monthly,64,4,0
+370,Jan 2026,Campus,Central,Weekly,39,21,0
+371,Sep 2025,Partner organization,North,Monthly,16,9,0
+372,Aug 2025,Campus,South,Monthly,48,6,0
+373,Nov 2026,Library,South,Every 2 weeks,21,22,0
+374,Apr 2025,Campus,North,Weekly,77,19,0
+375,Jul 2025,Community center,Central,Every 2 weeks,12,25,0
+376,Feb 2025,Clinic,South,Weekly,0,19,0
+377,Jul 2026,Partner organization,South,Monthly,3,21,1
+378,Jul 2025,Partner organization,North,Weekly,34,30,1
+379,Nov 2025,Partner organization,Central,Monthly,33,0,0
+380,Jul 2025,Library,Central,Monthly,16,32,1
+381,Apr 2025,Clinic,South,Monthly,101,24,1
+382,Oct 2025,Campus,Central,Every 2 weeks,22,12,0
+383,Apr 2025,Clinic,Central,Monthly,30,15,0
+384,Feb 2025,Library,North,Monthly,31,26,0
+385,Mar 2025,Library,South,Monthly,40,28,1
+386,Sep 2026,Community center,North,Weekly,36,28,1
+387,Oct 2026,Community center,Central,Every 2 weeks,7,14,0
+388,Jul 2025,Clinic,North,Weekly,39,16,1
+389,Oct 2026,Clinic,South,Monthly,83,9,1
+390,Jul 2025,Partner organization,Central,Every 2 weeks,0,6,0
+391,Jul 2026,Library,Central,Every 2 weeks,44,8,0
+392,May 2025,Library,Central,Every 2 weeks,60,10,1
+393,Feb 2025,Library,Central,Every 2 weeks,19,23,1
+394,Apr 2025,Community center,North,Monthly,67,21,0
+395,Apr 2026,Community center,South,Monthly,48,28,1
+396,Feb 2026,Partner organization,Central,Monthly,33,22,0
+397,Nov 2025,Community center,North,Every 2 weeks,43,16,0
+398,Jan 2026,Clinic,Central,Every 2 weeks,0,11,0
+399,Jan 2025,Clinic,Central,Monthly,54,7,0
+400,Feb 2025,Clinic,South,Monthly,70,19,0
+401,May 2026,Community center,Central,Weekly,65,7,0
+402,Jan 2025,Partner organization,South,Monthly,53,9,1
+403,Mar 2026,Partner organization,South,Monthly,39,18,0
+404,Dec 2026,Community center,South,Every 2 weeks,42,24,0
+405,Nov 2026,Clinic,North,Weekly,56,18,0
+406,Aug 2026,Library,Central,Monthly,8,18,1
+407,Mar 2025,Community center,Central,Monthly,27,12,0
+408,Sep 2025,Library,South,Every 2 weeks,40,18,0
+409,Aug 2025,Community center,Central,Monthly,32,18,0
+410,Nov 2026,Library,North,Monthly,88,7,1
+411,Apr 2026,Clinic,Central,Every 2 weeks,49,14,0
+412,Sep 2026,Campus,South,Monthly,14,15,0
+413,Apr 2025,Community center,North,Every 2 weeks,41,4,1
+414,Sep 2026,Library,South,Monthly,63,21,0
+415,Jan 2025,Clinic,South,Every 2 weeks,59,9,0
+416,Dec 2025,Partner organization,Central,Monthly,50,7,0
+417,Dec 2025,Library,North,Every 2 weeks,23,9,0
+418,Apr 2026,Partner organization,North,Monthly,27,21,0
+419,Oct 2025,Community center,South,Monthly,21,32,0
+420,Nov 2026,Partner organization,Central,Monthly,11,30,0
+421,Oct 2026,Library,North,Every 2 weeks,53,24,0
+422,May 2025,Partner organization,North,Weekly,62,11,0
+423,Dec 2025,Campus,Central,Weekly,41,10,0
+424,Jul 2026,Community center,Central,Monthly,0,18,0
+425,Mar 2025,Community center,North,Every 2 weeks,9,32,0
+426,Apr 2026,Community center,Central,Monthly,59,35,1
+427,Jun 2025,Clinic,North,Weekly,91,16,0
+428,Dec 2026,Community center,South,Every 2 weeks,62,13,0
+429,May 2025,Community center,South,Monthly,25,22,0
+430,May 2026,Community center,North,Every 2 weeks,30,15,0
+431,Aug 2026,Community center,South,Every 2 weeks,87,14,1
+432,Jun 2025,Community center,North,Weekly,33,20,0
+433,Apr 2025,Library,South,Monthly,44,19,1
+434,Mar 2026,Campus,Central,Monthly,14,34,1
+435,Jul 2026,Community center,South,Monthly,24,24,0
+436,Feb 2025,Community center,North,Weekly,17,21,0
+437,Jul 2025,Community center,Central,Every 2 weeks,29,0,0
+438,Jul 2026,Library,Central,Every 2 weeks,0,15,0
+439,Dec 2026,Library,North,Weekly,52,0,0
+440,Jul 2025,Community center,Central,Monthly,45,20,0
+441,Nov 2026,Community center,Central,Weekly,93,23,1
+442,Jun 2025,Clinic,South,Every 2 weeks,47,29,0
+443,Nov 2026,Partner organization,Central,Every 2 weeks,71,45,1
+444,Aug 2025,Partner organization,Central,Every 2 weeks,0,18,0
+445,Dec 2026,Campus,South,Every 2 weeks,59,8,0
+446,Mar 2026,Partner organization,North,Monthly,50,22,1
+447,Jun 2025,Partner organization,South,Every 2 weeks,28,0,0
+448,Feb 2026,Clinic,North,Weekly,23,35,0
+449,Oct 2026,Community center,North,Weekly,27,15,0
+450,Jan 2025,Partner organization,Central,Weekly,37,39,1
+451,Aug 2026,Community center,South,Weekly,12,16,0
+452,Jul 2026,Clinic,Central,Monthly,63,9,1
+453,Dec 2025,Partner organization,Central,Monthly,60,16,0
+454,Jan 2026,Library,South,Weekly,29,5,0
+455,Mar 2025,Community center,South,Every 2 weeks,33,10,0
+456,Jan 2026,Partner organization,North,Monthly,53,33,0
+457,Feb 2026,Partner organization,South,Every 2 weeks,99,12,0
+458,Dec 2025,Clinic,North,Monthly,0,31,0
+459,Dec 2026,Library,Central,Every 2 weeks,45,13,1
+460,Sep 2026,Clinic,South,Weekly,28,20,0
+461,Jan 2025,Clinic,South,Weekly,59,20,0
+462,Oct 2026,Library,Central,Monthly,85,32,1
+463,Mar 2025,Partner organization,South,Monthly,40,40,0
+464,Aug 2026,Partner organization,South,Every 2 weeks,0,17,0
+465,Mar 2026,Library,South,Monthly,38,16,0
+466,Nov 2026,Community center,North,Every 2 weeks,37,18,0
+467,Dec 2026,Partner organization,North,Monthly,24,4,0
+468,Jul 2026,Campus,North,Every 2 weeks,22,17,0
+469,Apr 2026,Clinic,North,Every 2 weeks,66,14,0
+470,Nov 2025,Campus,Central,Every 2 weeks,49,17,1
+471,Dec 2025,Partner organization,South,Monthly,46,7,1
+472,Feb 2025,Partner organization,North,Monthly,17,18,0
+473,Dec 2026,Campus,South,Every 2 weeks,28,21,0
+474,Oct 2025,Community center,North,Monthly,9,30,1
+475,Jan 2026,Clinic,Central,Monthly,55,17,0
+476,Aug 2025,Clinic,South,Every 2 weeks,70,20,0
+477,Nov 2025,Community center,Central,Every 2 weeks,21,15,0
+478,Feb 2026,Clinic,South,Every 2 weeks,31,16,1
+479,Aug 2025,Community center,Central,Weekly,13,23,0
+480,Sep 2026,Library,Central,Monthly,55,41,1
+481,Aug 2026,Community center,Central,Every 2 weeks,10,21,0
+482,Feb 2025,Community center,South,Monthly,33,13,0
+483,Mar 2026,Library,Central,Every 2 weeks,61,20,1
+484,Jun 2026,Community center,Central,Monthly,1,14,0
+485,Jun 2025,Campus,South,Every 2 weeks,29,23,0
+486,Apr 2025,Library,South,Every 2 weeks,43,13,0
+487,Jul 2026,Campus,Central,Every 2 weeks,23,2,0
+488,Sep 2026,Campus,South,Every 2 weeks,39,9,0
+489,May 2026,Library,South,Every 2 weeks,89,30,1
+490,Jun 2026,Library,Central,Monthly,25,17,1
+491,Sep 2026,Community center,North,Weekly,54,2,0
+492,Feb 2026,Library,South,Every 2 weeks,39,26,0
+493,Jun 2025,Library,North,Every 2 weeks,26,16,0
+494,Jul 2026,Community center,North,Monthly,77,24,1
+495,Feb 2025,Campus,North,Monthly,59,12,0
+496,Aug 2026,Library,South,Every 2 weeks,62,22,1
+497,Sep 2025,Clinic,Central,Monthly,62,28,0
+498,Dec 2025,Clinic,North,Every 2 weeks,0,15,1
+499,Jul 2025,Library,Central,Monthly,42,24,0
+500,Sep 2025,Campus,Central,Monthly,64,31,1
+501,Nov 2026,Clinic,North,Every 2 weeks,118,5,0
+502,Jun 2026,Clinic,South,Every 2 weeks,27,6,0
+503,Aug 2025,Partner organization,South,Monthly,81,21,1
+504,Sep 2025,Campus,Central,Monthly,30,12,0
+505,May 2026,Campus,Central,Every 2 weeks,12,4,0
+506,Feb 2025,Community center,South,Monthly,34,35,0
+507,Feb 2025,Library,North,Weekly,23,33,0
+508,Apr 2026,Community center,North,Monthly,28,23,0
+509,Nov 2025,Community center,South,Monthly,69,29,0
+510,Jul 2025,Library,Central,Monthly,0,10,0
+511,Jul 2026,Clinic,South,Monthly,21,32,0
+512,Feb 2026,Clinic,North,Monthly,70,13,0
+513,Jul 2026,Library,Central,Monthly,46,14,0
+514,Aug 2025,Community center,South,Monthly,26,6,0
+515,Feb 2026,Partner organization,North,Monthly,49,40,0
+516,Jul 2025,Campus,Central,Every 2 weeks,69,11,1
+517,Oct 2025,Community center,South,Every 2 weeks,28,7,0
+518,Dec 2025,Clinic,South,Weekly,44,33,1
+519,Sep 2026,Community center,North,Monthly,15,19,0
+520,Sep 2025,Community center,North,Every 2 weeks,65,16,0
